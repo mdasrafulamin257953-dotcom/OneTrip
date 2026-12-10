@@ -1,0 +1,20 @@
+ONE TRIP REVISION 3 - VALIDATION REPORT
+
+Completed checks:
+- JavaScript syntax: PASSED (wwwroot/js/site.js)
+- JavaScript syntax: PASSED (wwwroot/js/chatbot.js)
+- Login password toggle presence/count: PASSED
+- Registration password toggle presence/count: PASSED
+- Role-aware duplicate phone validation presence: PASSED
+- Time-based English and Bangla greeting presence: PASSED
+- Chatbot greeting-on-open behavior wiring: PASSED
+- CSS brace balance: PASSED
+- C# changed-file delimiter/structure scan: PASSED
+- Existing portable database same-role phone duplicate scan: PASSED
+- ZIP archive integrity: run after packaging
+
+Environment limitation:
+A complete dotnet restore/build could not be executed because the .NET SDK is not installed in this environment. Run the following locally before deployment:
+
+    dotnet restore
+    dotnet build

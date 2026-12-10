@@ -1,0 +1,21 @@
+ONE TRIP REVISION 4 VALIDATION
+==============================
+
+Validated:
+- Admin Route Create/Edit forms use multipart/form-data.
+- Admin Schedule Create/Edit forms use multipart/form-data.
+- Employee Route Create/Edit forms use multipart/form-data.
+- Employee Schedule Create/Edit forms use multipart/form-data.
+- All eight pages render the shared transport image picker.
+- All four controllers save new images and accept valid recent image selections.
+- Schedule pages now load current/recent images on GET and after validation errors.
+- JavaScript syntax check passed with Node.js.
+- Edited C# files passed delimiter/structure checks.
+- ZIP archive integrity test passed after packaging.
+
+Supported image formats:
+JPG, JPEG, JPE, JFIF, PNG, WEBP, GIF, BMP, AVIF
+Maximum size: 10 MB
+
+Not executed in this environment:
+- Full dotnet restore/build/run, because the .NET SDK is not installed in the execution environment.

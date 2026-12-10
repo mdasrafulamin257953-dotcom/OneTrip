@@ -1,0 +1,14 @@
+MASTER ADMIN MANUAL TEST
+========================
+
+1. Run RESET_DATABASE.bat, then start the project.
+2. Log in as masteradmin@onetrip.local / MasterAdmin123!
+3. Open Admin > Users.
+4. Confirm the Master Admin row says Protected and has no role, status, or delete controls.
+5. Confirm the normal Admin row has Suspend, role, and Delete controls.
+6. Delete or demote the normal Admin to test Master Admin authority.
+7. Reset the database again.
+8. Log in as admin@onetrip.local / Admin123!
+9. Open Admin > Users.
+10. Confirm the Master Admin is protected.
+11. Confirm the normal Admin cannot delete accounts or manage another Admin.

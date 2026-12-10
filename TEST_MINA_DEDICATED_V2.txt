@@ -1,0 +1,15 @@
+MINA V2 QUICK ACCEPTANCE TEST
+
+[ ] First successful message today receives one greeting.
+[ ] Second message today does not receive another daily greeting.
+[ ] "logn" is interpreted as login and opens Login.
+[ ] "regster" is interpreted as register and opens Register.
+[ ] "bokking" returns booking choices instead of asking for a route.
+[ ] "booking dekhte chai" answers in Bangla and directs to My Bookings/login.
+[ ] "password vule gechi" answers in Bangla with password/support guidance.
+[ ] "Dhaka to Sylhet tomorow" corrects tomorrow and continues travel search.
+[ ] English query receives English response even if the page language is Bangla.
+[ ] Bangla/Banglish query receives Bangla response even if the page language is English.
+[ ] Correction note is shown only when Mina changes a likely typo.
+[ ] Chat history, suggestions and action button remain usable.
+[ ] Mobile chat panel fits within the viewport.

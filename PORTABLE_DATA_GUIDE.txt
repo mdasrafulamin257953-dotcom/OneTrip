@@ -1,0 +1,39 @@
+ONETRIP PORTABLE DATA GUIDE
+===========================
+
+DATA LOCATIONS
+--------------
+Database:
+  App_Data\OneTrip.db
+
+Uploaded profile and transport pictures:
+  wwwroot\uploads
+
+UPGRADE WITHOUT LOSING CURRENT DATA
+-----------------------------------
+1. Extract the new project into a separate folder.
+2. Close Visual Studio and stop both old/new websites.
+3. In the NEW folder, run IMPORT_EXISTING_DATA.bat.
+4. Paste the full path of the OLD OneTrip folder.
+5. Open the new OneTrip.sln and run it.
+
+MOVE TO ANOTHER COMPUTER
+------------------------
+1. Close the website and Visual Studio.
+2. Run CREATE_PORTABLE_COPY.bat.
+3. Move the generated OneTrip-Portable-*.zip.
+4. Extract the complete ZIP on the other computer.
+5. Open OneTrip.sln.
+6. Do not run RESET_DATABASE.bat.
+
+BACKUP AND RESTORE
+------------------
+- BACKUP_DATA.bat creates a timestamped database/image backup.
+- RESTORE_LATEST_DATA.bat restores the newest backup.
+
+IMPORTANT LIMITATION
+--------------------
+A portable copy contains the latest records available at the moment it is made.
+Two separate computers do not automatically exchange later changes. Automatic
+live synchronization requires one hosted OneTrip application with one shared
+server database.

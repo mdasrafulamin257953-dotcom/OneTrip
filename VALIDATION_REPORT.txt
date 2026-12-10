@@ -1,0 +1,26 @@
+ONETRIP LOCAL VALIDATION REPORT
+===============================
+
+Completed checks
+----------------
+- All JavaScript files passed node --check.
+- appsettings and launchSettings JSON parsed successfully.
+- OneTrip.csproj and OneTrip.slnx XML parsed successfully.
+- All C# files passed lexical delimiter and unclosed-string/comment checks.
+- Razor files passed structural brace checks.
+- CSS braces are balanced.
+- Razor forms were scanned for nested/unclosed form elements.
+- Referenced local CSS, JavaScript and image files were checked.
+- No microphone control, voice-search script, SpeechRecognition code or voice dialog is loaded by a view.
+- User, Employee, Admin and Master Admin use the shared self-service profile-photo update action.
+- Admin employee profile editing is blocked by the controller; the details page is read-only.
+- Employee attendance/activity/rating and user booking/support/refund/wallet views are present.
+- The active language menu displays ENG or বাংলা.
+- MutationObserver-based live rewriting is absent; autocomplete does not replace text on Tab.
+- The portable database/import/backup/copy scripts and required data folders are included.
+- SQLite startup SQL for the activity table and unique email index was executed against a test SQLite database.
+- ZIP file integrity was checked after packaging.
+
+Build limitation
+----------------
+The .NET SDK is not installed in this workspace, so dotnet restore and dotnet build could not be executed here. Open the solution in Visual Studio, allow NuGet restore, and run Build > Rebuild Solution before the final demonstration.

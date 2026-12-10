@@ -1,0 +1,19 @@
+OneTrip build fixes
+===================
+
+1. Fixed C# compiler error CS1628:
+   "Cannot use ref, out, or in parameter 'from' inside an anonymous method..."
+   ResolveRoute now returns a named tuple instead of using out parameters. This removes
+   the captured out parameter from the LINQ lambda.
+
+2. Fixed NuGet high-severity vulnerability warning for:
+   SQLitePCLRaw.lib.e_sqlite3 2.1.11 / GHSA-2m69-gcr7-jv3q
+   The project now explicitly references SQLitePCLRaw.bundle_e_sqlite3 3.0.4, which uses
+   a current SourceGear SQLite native build rather than the vulnerable 2.1.11 library.
+
+After extracting this project:
+- Close Visual Studio.
+- Delete any old bin and obj folders if they exist.
+- Open OneTrip.sln.
+- Build > Clean Solution.
+- Build > Rebuild Solution.

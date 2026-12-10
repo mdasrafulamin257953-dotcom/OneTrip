@@ -1,0 +1,58 @@
+ONETRIP NEW FEATURE TEST CHECKLIST
+=================================
+
+A. SEARCH SUGGESTIONS
+1. Open the Home page.
+2. Confirm From and To are empty.
+3. Type D in From.
+4. Confirm suggestions such as Dhaka, Dhanmondi, Dhamrai, Dohar and Dinajpur appear.
+5. Select a suggestion and repeat for To.
+
+B. AI SEARCH
+1. In the AI field, enter:
+   Dhaka to Cox's Bazar tomorrow by bus under 1000
+2. Click Ask AI.
+3. Confirm the interpreted request and matching trips appear.
+4. Also test:
+   Dhaka to Sylhet tomorrow by flight for 2 passengers
+
+C. CHATBOT
+1. Click the AI circle at the bottom-right.
+2. Ask: How do I book?
+3. Ask: Dhaka to Cox's Bazar tomorrow by bus
+4. Log in as the demo User and ask about TRIP123456.
+
+D. PROFILE PICTURE
+1. Log in as User and open My Profile.
+2. Upload a JPG/PNG/WEBP image and save.
+3. Confirm it appears in the navigation and profile page.
+4. Repeat from Employee Profile.
+5. Log in as Admin and use My Profile in the admin sidebar.
+
+E. USER AND EMPLOYEE MANAGEMENT
+1. Log in as Admin.
+2. Open User Management and create/edit/suspend a user.
+3. Open Employee Management and create/edit/suspend an employee.
+4. Upload profile photos when creating or editing.
+
+F. ROUTE IMAGE AND EMPLOYEE ROUTES
+1. As Admin, open Routes and add a route with a transport photo.
+2. Confirm the photo appears in the route table and public search results.
+3. Log in as Employee.
+4. Open Routes and Schedules.
+5. Create or edit a route/schedule and upload a photo.
+
+G. ADMIN BOOKING MANAGEMENT
+1. Log in as Admin.
+2. Open Booking Management.
+3. Hold a Pending or Confirmed booking and provide a reason.
+4. Confirm the booking displays OnHold.
+5. Release it and confirm it returns to Pending.
+6. Test status update and deletion on a disposable booking.
+
+H. MASTER ADMIN SECURITY
+1. Log in as normal Admin and open Administrators & Roles.
+2. Confirm the Master Admin cannot be changed or deleted.
+3. Log in as Master Admin.
+4. Confirm another Admin can be demoted or deleted.
+5. Confirm the Master Admin still cannot delete their own account.

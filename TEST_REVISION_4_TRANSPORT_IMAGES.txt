@@ -1,0 +1,26 @@
+REVISION 4 TRANSPORT IMAGE TESTS
+================================
+
+Test these pages as both Admin and Employee:
+1. Routes > Add Route
+2. Routes > Edit Route
+3. Schedules > Add Schedule
+4. Schedules > Edit Schedule
+
+For each page:
+- Click "Choose Transport Image" and select a JPG or PNG.
+- Confirm the preview changes immediately.
+- Confirm the selected filename appears.
+- Submit the form and confirm the image appears in the listing.
+- Edit the same item and confirm the current image appears.
+- Select a recent image and save.
+- Drag and drop an image onto the preview area and save.
+
+Supported files:
+JPG, JPEG, JPE, JFIF, PNG, WEBP, GIF, BMP, AVIF
+Maximum: 10 MB
+
+Negative tests:
+- Try a PDF renamed to .jpg: it must be rejected.
+- Try an image larger than 10 MB: it must be rejected.
+- Try a .svg or .exe: it must be rejected.

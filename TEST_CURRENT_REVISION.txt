@@ -1,0 +1,13 @@
+ONETRIP CURRENT REVISION TEST GUIDE
+===================================
+
+1. Confirm no microphone/voice button appears on Home, Search or Mina.
+2. Log in as User, Employee, Admin and Master Admin; open My Profile and update the role's own photo.
+3. Log in as Admin; open Employee Management; select an employee.
+4. Confirm the employee profile is read-only and attendance, activities and rating appear.
+5. Open User Management; select a user and review booking, support, refund and wallet activity.
+6. Switch language. The menu button must show ENG or বাংলা according to the active language.
+7. Type English and Bangla into search fields. Confirm characters do not jump, reorder or get replaced by Tab.
+8. Submit incomplete manual or natural-language search data. Mina must ask for missing information.
+9. Run BACKUP_DATA.bat, then CREATE_PORTABLE_COPY.bat after closing the application.
+10. Never run RESET_DATABASE.bat when preserving records.

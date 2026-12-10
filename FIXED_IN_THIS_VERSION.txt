@@ -1,0 +1,46 @@
+ONETRIP — PROFESSIONAL MANAGEMENT, PROFILE AND PORTABLE DATA REVISION
+=====================================================================
+
+1. Voice search removed
+- No microphone button, speech-recognition script or voice dialog is loaded.
+- Search and Mina remain text-based in English and Bangla.
+
+2. Professional self-service profile
+- User, Employee, Admin and Master Admin can update their own details and photo.
+- The page uses a professional identity card, editable information panel and a separate security action area.
+- Reset Password is no longer placed below a large duplicate profile-picture preview.
+
+3. Employee intelligence for Admin
+- Employee list opens a full read-only employee activity profile.
+- Admin can see profile details but cannot edit employee profile information.
+- Attendance totals include Present, Late, Absent, On Leave, late minutes, attendance rate, punctuality and recorded work hours.
+- Operational totals include booking status actions, support replies, resolved tickets, refunds, routes and schedules.
+- A weighted performance score and five-star rating are calculated from recorded attendance and work activity.
+- Recent attendance and operational audit history are shown.
+
+4. User intelligence for Admin
+- User list opens profile, booking, spending, support, refund and wallet activity.
+- A customer activity score and rating are displayed.
+
+5. Language control
+- One language menu replaces the old EN / বাংলা display.
+- It shows ENG while English is active and বাংলা while Bangla is active.
+
+6. Smooth typing
+- No MutationObserver repeatedly translates live DOM changes.
+- Autocomplete respects Bangla IME composition.
+- Tab closes suggestions normally and does not replace text.
+- Suggestions never update the field unless the user explicitly selects one.
+
+7. Portable persistent data
+- Database: App_Data\OneTrip.db
+- Uploaded files: wwwroot\uploads
+- IMPORT_EXISTING_DATA.bat imports the current database and pictures from an older project.
+- CREATE_PORTABLE_COPY.bat creates a transferable ZIP containing the latest local data snapshot.
+- Separate computers require a shared hosted database for automatic live synchronization.
+
+MINA PROFESSIONAL CHATBOT UPGRADE
+- Mina now handles ticket search, schedules, recommendations, comparisons, bookings, payments, refunds, offers, account help, FAQs and support routing.
+- Mina reads the logged-in user's booking/payment/refund/wallet data securely.
+- Added departure-time and class filters, session chat history, professional quick actions and honest unsupported-feature responses.
+- See MINA_PROFESSIONAL_CHATBOT.md and TEST_MINA_PROFESSIONAL_CHATBOT.txt.

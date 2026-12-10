@@ -1,0 +1,27 @@
+## .NET build output
+bin/
+obj/
+
+## Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Rider / VS Code
+.idea/
+.vscode/
+
+## Local configuration and secrets
+appsettings.Local.json
+secrets.json
+
+## Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+## OS metadata
+.DS_Store
+Thumbs.db

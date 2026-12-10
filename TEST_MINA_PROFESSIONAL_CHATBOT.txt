@@ -1,0 +1,67 @@
+MINA PROFESSIONAL CHATBOT - MANUAL TEST CHECKLIST
+=================================================
+
+Run the project, open Mina, and test the following queries.
+
+1. GENERAL
+- Hello
+- What can you do?
+- I need help
+
+2. SEARCH AND RECOMMENDATION
+- Show the cheapest ticket from Dhaka to Sylhet tomorrow for 2 passengers.
+- Find AC buses from Dhaka to Rangpur tomorrow morning.
+- I want to leave Dhaka for Chattogram after 6 PM tomorrow.
+- Compare bus, train and flight from Dhaka to Chattogram tomorrow.
+- Which option reaches Cox's Bazar earliest from Dhaka tomorrow?
+- Show the last flight from Dhaka to Cox's Bazar today.
+- I have a budget of 1500 taka. Where can I travel from Dhaka?
+
+3. BOOKING AND TICKET
+- Show my bookings.
+- Is my ticket confirmed?
+- Download my e-ticket.
+- Show my QR code.
+- Check booking TRIP<valid booking number>.
+
+4. PAYMENT
+- How can I pay?
+- Can I pay with bKash?
+- What is my wallet balance?
+- Was my latest payment successful?
+
+5. CANCELLATION AND REFUND
+- Cancel my ticket.
+- What is the refund policy?
+- Check my refund status.
+- Can I reschedule my ticket?
+
+6. SEATS
+- Show available seats.
+- Can I choose two adjacent seats?
+- I want a window seat.
+- Change my seat.
+
+7. OFFERS AND ACCOUNT
+- Today's offers.
+- Is there a promo code?
+- How do I change my phone number?
+- I forgot my password.
+- I cannot login.
+
+8. PROFESSIONAL LIMITATION RESPONSES
+- Is the train delayed?
+- Show only refundable tickets.
+- Find a non-stop flight.
+- Find transport with Wi-Fi.
+- I need wheelchair assistance.
+- Alert me when seats become available.
+- What is the weather at my destination?
+- Which transport is safest?
+
+EXPECTED RESULT
+- Mina should answer directly when OneTrip contains the data.
+- Mina should ask only for missing route/date/transport/passenger details.
+- Account information should require login and must only show the current user's data.
+- Unsupported live/operator-specific features should be explained honestly with a Support link.
+- The chat history should remain during the browser session and clear when the refresh/new-conversation button is pressed.

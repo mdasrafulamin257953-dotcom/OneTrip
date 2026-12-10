@@ -1,0 +1,13 @@
+ONE TRIP MINA DEDICATED CHATBOT V2 - VALIDATION
+
+[PASS] JavaScript syntax: node --check wwwroot/js/chatbot.js
+[PASS] C# delimiter/string lexical scan for modified files
+[PASS] Razor chatbot partial parsed as HTML fragment
+[PASS] CSS opening/closing brace count matched
+[PASS] Daily greeting request fields and local-day storage implemented
+[PASS] English/Bangla/Banglish response-language detection implemented
+[PASS] Common typo normalization and interpretation note implemented
+[PASS] Keyword navigation for login/register/booking/ticket/payment/refund/profile/wallet/offers/support implemented
+
+[NOT RUN] Full dotnet build: .NET SDK is not installed in this execution environment.
+Run locally: dotnet restore && dotnet build

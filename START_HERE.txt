@@ -1,0 +1,37 @@
+ONETRIP PROFESSIONAL MANAGEMENT — START HERE
+==============================================
+
+FIRST RUN
+---------
+1. Extract this ZIP into a NEW folder.
+2. To keep data from your current/old project, close both projects and run:
+   IMPORT_EXISTING_DATA.bat
+3. Open OneTrip.sln in Visual Studio.
+4. Wait for NuGet restore.
+5. Select "OneTrip (HTTP)" beside the Run button.
+6. Press Ctrl + F5.
+7. Open http://localhost:5158 if needed.
+
+IMPORTANT
+---------
+- Voice search has been removed.
+- Do not run RESET_DATABASE.bat when you need to keep data.
+- The database is App_Data\OneTrip.db.
+- Uploaded profile and transport pictures are in wwwroot\uploads.
+- Run CREATE_PORTABLE_COPY.bat before moving the project to another computer.
+
+LATEST MANAGEMENT FEATURES
+--------------------------
+- Professional self-service profile page for every role.
+- Read-only employee profile for Admin with attendance, activity and rating.
+- Complete user activity page with bookings, support, refunds and wallet history.
+- ENG/বাংলা language menu button.
+- Smooth typing without live DOM rewriting or Tab-based value replacement.
+- Mina text-based conversational search asks for missing travel information.
+
+DEMO LOGIN
+----------
+Master Admin: masteradmin@onetrip.local / MasterAdmin123!
+Admin:        admin@onetrip.local       / Admin123!
+Employee:     employee@onetrip.local    / Employee123!
+User:         user@onetrip.local        / User123!

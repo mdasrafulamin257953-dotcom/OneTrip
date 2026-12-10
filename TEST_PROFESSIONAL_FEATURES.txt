@@ -1,0 +1,63 @@
+ONETRIP PROFESSIONAL FEATURE TEST CHECKLIST
+===========================================
+
+A. BACK BUTTON
+1. Open Home: confirm no Back button appears.
+2. Open Search, Offers, Profile, Admin and Employee pages.
+3. Confirm the Back button appears in the top-left and returns to the previous page.
+
+B. ENGLISH / BANGLA
+1. Click বাংলা in the public navigation.
+2. Confirm navigation, search, profile and common action labels change to Bangla.
+3. Open Admin and Employee portals and use the top-bar language switch.
+4. Click EN to return to English.
+
+C. CONVERSATIONAL AI SEARCH
+1. Search: I want to go Sylhet from Dhaka
+2. Confirm the interpretation is Dhaka → Sylhet and all upcoming matching schedules appear.
+3. Search: Need 2 bus tickets to Sylhet from Dhaka tomorrow under 1500
+4. Confirm route, passenger, transport, date and fare filters are extracted.
+5. Search: আমি ঢাকা থেকে সিলেট যেতে চাই
+6. Confirm the same route is found from Bangla conversation.
+
+D. VOICE SEARCH
+1. On Home select English, click the microphone and say: I want to go Sylhet from Dhaka.
+2. Submit and confirm matching schedules.
+3. Select বাংলা and say: আমি ঢাকা থেকে সিলেট যেতে চাই.
+4. Repeat inside Mina.
+
+E. SMART PICTURE PICKER
+1. Upload a profile picture and save it.
+2. Upload another picture.
+3. Confirm the current/recent pictures appear above the Choose Picture button.
+4. Select an older picture and save.
+5. Repeat while creating/editing a route as Admin and Employee.
+
+F. ATTENDANCE
+1. Log in as Employee and open My Attendance.
+2. Check in and then check out.
+3. Log in as Admin and open Employee Attendance.
+4. Mark Present, Late, Absent and On Leave; enter times/remarks and save.
+5. Use Close Attendance for a past/today date and export CSV.
+
+G. UNIQUE EMAIL
+1. Try registering with user@onetrip.local.
+2. Confirm the duplicate-email message appears and no account is created.
+3. Try assigning an existing email from Admin User/Employee Management.
+4. Confirm it is rejected.
+
+H. ACCOUNT ID AND PASSWORD
+1. Open each role's Profile and confirm its ID is visible.
+2. Use Reset Password/Change Password while logged in.
+3. Log out and confirm the new password works.
+4. As Admin, edit a User/Employee and optionally set a reset password.
+
+I. MINA
+1. Open Mina from a public page, Admin page and Employee page.
+2. Ask in English and Bangla.
+3. Ask for Dhaka → Sylhet schedules and booking/payment/refund help.
+
+J. MASTER ADMIN SECURITY
+1. Log in as normal Admin and confirm Master Admin cannot be changed/deleted.
+2. Log in as Master Admin and confirm another Admin can be managed.
+3. Confirm Master Admin still cannot delete or suspend their own protected account.
